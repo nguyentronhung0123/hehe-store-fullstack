@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.mega-menu-shadow {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.apple-card {
+  @apply bg-white rounded-2xl transition-all duration-300 hover:shadow-xl hover:-translate-y-1 p-4;
+}
+
+.btn-primary {
+  @apply bg-apple-blue text-white font-bold py-2 px-6 rounded-full transition-all duration-300 hover:bg-blue-600 hover:shadow-lg active:scale-95;
+}
+
+.btn-secondary {
+  @apply border-2 border-apple-blue text-apple-blue font-bold py-2 px-6 rounded-full transition-all duration-300 hover:bg-blue-50 active:scale-95;
+}
+
+.btn-danger {
+  @apply bg-apple-red text-white font-bold py-3 px-8 rounded-full transition-all duration-300 hover:bg-red-700 hover:shadow-lg active:scale-95;
+}

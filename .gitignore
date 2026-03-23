@@ -1,0 +1,7 @@
+node_modules/
+dist/
+backend/bin/
+backend/obj/
+backend/appsettings.Development.json
+.env
+.DS_Store
